@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 96" width="180" height="96" fill="none">
+  <rect x="4" y="14" width="172" height="68" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="4" y="14" width="4" height="68" rx="2" fill="#0284C7"/>
+  <text x="92" y="40" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="2" fill="#0369A1">PRECISION</text>
+  <text x="92" y="61" text-anchor="middle" font-family="Geist, system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#0B1320">Jigs & Gauges</text>
+</svg>

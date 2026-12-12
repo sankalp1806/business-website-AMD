@@ -1,0 +1,1 @@
+var e=[`dfm`,`manufacturing`,`production`],t=t=>e.includes(t??``)?t:`dfm`;export{t as toModelVariant};

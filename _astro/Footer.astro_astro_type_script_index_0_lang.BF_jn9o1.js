@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/footer-scene.Y38udOfZ.js","_astro/three.module.CQIs7YKx.js","_astro/product.C2Yla3WK.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.CxFQXtKk.js";var t=document.querySelector(`[data-footer-scene]`);if(t){let n=new IntersectionObserver(r=>{r.some(e=>e.isIntersecting)&&(n.disconnect(),e(async()=>{let{mountFooterScene:e}=await import(`./footer-scene.Y38udOfZ.js`);return{mountFooterScene:e}},__vite__mapDeps([0,1,2])).then(({mountFooterScene:e})=>e(t)).catch(()=>{}))},{rootMargin:`400px`});n.observe(t)}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B1220"/>
+  <path d="M22 52C11 47 6 36 10 24C14 12 27 6 41 10C50 13 55 20 56 28C51 22 44 18 36 18C24 18 17 26 17 35C17 42 19 47 22 52Z" fill="#38BDF8"/>
+  <path d="M31 54C22 52 17 44 19 35C22 27 31 22 42 25C49 27 53 33 55 40C50 34 44 31 37 31C29 31 24 37 25 44C26 49 28 52 31 54Z" fill="#0284C7"/>
+  <text x="23" y="38" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF">AMD</text>
+</svg>
