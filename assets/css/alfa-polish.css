@@ -10,7 +10,7 @@ html, body {
   gap: 16px;
 }
 
-/* Hero MK TOOLING backdrop wordmark (matching reference style & depth behind 3D mold) */
+/* Hero AMD TOOLING backdrop wordmark (matching reference style & depth behind 3D mold) */
 .hero {
   min-height: max(720px, 100svh - 80px);
 }
@@ -56,20 +56,20 @@ html, body {
 .hero[data-astro-cid-x27noag6] precision-visual {
   z-index: -1;
 }
-.hero-mk-svg {
+.hero-amd-svg {
   width: 100%;
   height: auto;
   display: block;
   overflow: visible;
 }
-.hero-mk-dust {
+.hero-amd-dust {
   position: absolute;
   inset: 0 var(--gutter);
   width: calc(100% - var(--gutter) * 2);
   height: 128%;
   pointer-events: none;
 }
-.hero-mk-text {
+.hero-amd-text {
   font-family: Impact, 'Arial Narrow Bold', 'Haettenschweiler', 'Geist', sans-serif;
   font-size: 205px;
   font-weight: 900;
