@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" width="320" height="56" fill="none" role="img" aria-label="Alfa Mold &amp; Dies">
+  <!-- Wave emblem for dark footer -->
+  <path d="M18 46C9 42 4 33 7 23C10 13 21 7 33 10C41 12 46 18 47 25C43 20 37 16 30 16C20 16 14 23 14 31C14 37 16 42 18 46Z" fill="#38BDF8"/>
+  <path d="M26 48C18 46 14 39 16 31C18 24 26 20 35 22C41 24 45 29 46 35C42 30 37 28 31 28C24 28 20 33 21 39C22 43 24 46 26 48Z" fill="#0284C7" opacity="0.92"/>
+  <text x="19" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.06em" fill="#EF4444">AMD</text>
+  <!-- Wordmark -->
+  <text x="58" y="36" font-family="system-ui, -apple-system, 'Geist', sans-serif" font-size="27" font-weight="700" font-style="italic" letter-spacing="-0.02em" fill="#38BDF8">alfa</text>
+  <text x="118" y="36" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="500" font-style="italic" letter-spacing="0.01em" fill="#F8FAFC">Mold &amp; Dies</text>
+</svg>

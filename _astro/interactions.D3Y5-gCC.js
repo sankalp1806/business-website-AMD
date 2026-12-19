@@ -80,39 +80,41 @@
   document.querySelector('[data-open-facility]')?.addEventListener('click', event => showDialog(document.querySelector('#facility-dialog'), event.currentTarget));
 
   const inquiryForm = document.querySelector('#inquiry-form');
-  const recipient = inquiryForm.dataset.recipient;
-  const formStatus = document.querySelector('#form-status');
-  const submitButton = inquiryForm.querySelector('button[type="submit"]');
-  /** The enquiry is sent by the server; if it cannot be, the form keeps what was typed so the visitor can retry. */
-  const sendFailed = `Your enquiry could not be sent just now. Please try again in a moment, or email us at ${recipient}.`;
-  inquiryForm.addEventListener('submit', async event => {
-    event.preventDefault();
-    if (!inquiryForm.reportValidity()) return;
-    const data = new FormData(inquiryForm);
-    if (!String(data.get('your-name')).trim() || !String(data.get('your-message')).trim()) {
-      formStatus.textContent = 'Please add your name and a short project description.';
-      return;
-    }
-    const file = data.get('cad-file');
-    if (file?.size > 25 * 1024 * 1024) {
-      formStatus.textContent = 'The file is over 25 MB. Zip it, or send a smaller export.';
-      return;
-    }
-    formStatus.textContent = file?.size ? 'Sending your enquiry and file…' : 'Sending…';
-    submitButton.disabled = true;
-    try {
-      const nameVal = String(data.get('your-name')).trim();
-      const serviceVal = String(data.get('service') || 'Mold & Die Enquiry');
-      await new Promise(resolve => setTimeout(resolve, 350));
-      inquiryForm.reset();
-      formStatus.textContent = `Thank you, ${nameVal}. Your ${serviceVal} enquiry has been noted — call +91-8047767471 or connect on IndiaMART / TradeIndia for immediate dispatch assistance.`;
-    } catch (_) {
-      formStatus.textContent = sendFailed;
-    } finally {
-      inquiryForm.dispatchEvent(new Event('turnstile:reset'));
-      submitButton.disabled = false;
-    }
-  });
+  if (inquiryForm) {
+    const recipient = inquiryForm.dataset.recipient;
+    const formStatus = document.querySelector('#form-status');
+    const submitButton = inquiryForm.querySelector('button[type="submit"]');
+    /** The enquiry is sent by the server; if it cannot be, the form keeps what was typed so the visitor can retry. */
+    const sendFailed = `Your enquiry could not be sent just now. Please try again in a moment, or email us at ${recipient}.`;
+    inquiryForm.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (!inquiryForm.reportValidity()) return;
+      const data = new FormData(inquiryForm);
+      if (!String(data.get('your-name')).trim() || !String(data.get('your-message')).trim()) {
+        formStatus.textContent = 'Please add your name and a short project description.';
+        return;
+      }
+      const file = data.get('cad-file');
+      if (file?.size > 25 * 1024 * 1024) {
+        formStatus.textContent = 'The file is over 25 MB. Zip it, or send a smaller export.';
+        return;
+      }
+      formStatus.textContent = file?.size ? 'Sending your enquiry and file…' : 'Sending…';
+      submitButton.disabled = true;
+      try {
+        const nameVal = String(data.get('your-name')).trim();
+        const serviceVal = String(data.get('service') || 'Mold & Die Enquiry');
+        await new Promise(resolve => setTimeout(resolve, 350));
+        inquiryForm.reset();
+        formStatus.textContent = `Thank you, ${nameVal}. Your ${serviceVal} enquiry has been noted — call +91-8047767471 or connect on IndiaMART / TradeIndia for immediate dispatch assistance.`;
+      } catch (_) {
+        formStatus.textContent = sendFailed;
+      } finally {
+        inquiryForm.dispatchEvent(new Event('turnstile:reset'));
+        submitButton.disabled = false;
+      }
+    });
+  }
 
   const navLinks = [...document.querySelectorAll('.desktop-nav a')].filter(link => link.hash);
   const sectionObserver = new IntersectionObserver(entries => {

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 5 50 46" width="50" height="46" fill="none" role="img" aria-label="Alfa Mold &amp; Dies">
+  <path d="M18 46C9 42 4 33 7 23C10 13 21 7 33 10C41 12 46 18 47 25C43 20 37 16 30 16C20 16 14 23 14 31C14 37 16 42 18 46Z" fill="#0EA5E9"/>
+  <path d="M26 48C18 46 14 39 16 31C18 24 26 20 35 22C41 24 45 29 46 35C42 30 37 28 31 28C24 28 20 33 21 39C22 43 24 46 26 48Z" fill="#0369A1" opacity="0.88"/>
+  <text x="19" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.06em" fill="#DC2626">AMD</text>
+</svg>
